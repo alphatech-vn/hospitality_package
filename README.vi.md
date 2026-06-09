@@ -62,49 +62,49 @@ Nó trình bày hospitality như một hệ thống kết nối với ba sản p
 
 Giao diện trong phòng cho khách, phục vụ:
 
-- chào mừng và thông tin thành viên,
-- gọi món ăn tại phòng,
-- đặt dịch vụ,
-- truy cập concierge,
-- điều khiển phòng như đèn, nhiệt độ, rèm và các chế độ.
+- Chào mừng và thông tin thành viên,
+- Gọi món ăn tại phòng,
+- Đặt dịch vụ,
+- Truy cập concierge,
+- Điều khiển phòng như đèn, nhiệt độ, rèm và các chế độ.
 
 Live surface:
 
-- https://alphabotapphub.pages.dev/hospitalityapp_dashboard/
+- Smart Tablet Live Surface: https://alphabotapphub.pages.dev/hospitalityapp_dashboard/
 
 ### 2. Smart CMS
 
 Workspace quản lý trung tâm cho nhân sự, phục vụ:
 
-- đặt phòng và trạng thái phòng,
-- booking dịch vụ và service requests,
-- chỉnh menu,
-- quản lý content và services,
-- tin nhắn nội bộ,
-- quản lý nhân sự,
-- analytics.
+- Đặt phòng và trạng thái phòng,
+- Booking dịch vụ và service requests,
+- Chỉnh menu,
+- Quản lý content và services,
+- Tin nhắn nội bộ,
+- Quản lý nhân sự,
+- Analytics.
 
 Live surface:
 
-- https://alphabotapphub.pages.dev/hospitalityapp/
+- Smart CMS Live Surface: https://alphabotapphub.pages.dev/hospitalityapp/
 
 ### 3. Operations & CRM
 
 Workspace vận hành và CRM cho:
 
-- lịch đặt phòng,
-- check-in và check-out,
-- lịch sử đặt phòng,
-- guest folio và giao tiếp với khách,
-- housekeeping và maintenance,
-- quản lý phòng và task,
-- revenue management,
-- analytics và reporting,
-- employee management.
+- Lịch đặt phòng,
+- Check-in và check-out,
+- Lịch sử đặt phòng,
+- Guest folio và giao tiếp với khách,
+- Housekeeping và maintenance,
+- Quản lý phòng và task,
+- Revenue management,
+- Analytics và reporting,
+- Employee management.
 
 Live surface:
 
-- https://alphabotapphub.pages.dev/hospitalityreservation/
+- Operations & CRM Live Surface: https://alphabotapphub.pages.dev/hospitalityreservation/
 
 ## Bạn Nhận Được Gì
 
@@ -164,10 +164,10 @@ Hospitality Suite được thiết kế cho một bài toán thực tế:
 
 ### Có Trong Demo Hệ Sinh Thái
 
-- portfolio landing surface,
-- guest tablet experience,
+- Portfolio landing surface,
+- Guest tablet experience,
 - Smart CMS management layer,
-- operations and CRM workspace.
+- Operations and CRM workspace.
 
 ### Lưu Ý Quan Trọng
 
@@ -223,25 +223,25 @@ Hospitality Suite là một hệ sinh thái hospitality closed-source.
 
 Repository này tồn tại để:
 
-- giải thích hệ sinh thái,
-- mô tả vai trò của từng app con,
-- công bố screenshot và tài liệu public,
-- cung cấp đầu mối liên hệ và hỗ trợ.
+- Giải thích hệ sinh thái,
+- Mô tả vai trò của từng app con,
+- Công bố screenshot và tài liệu public,
+- Cung cấp đầu mối liên hệ và hỗ trợ.
 
 Nó không bao gồm:
 
-- application source code,
-- deployment infrastructure,
-- private credentials,
-- customer hoặc guest data,
-- integration secrets.
+- Application source code,
+- Deployment infrastructure,
+- Private credentials,
+- Customer hoặc guest data,
+- Integration secrets.
 
 ## Phạm Vi Repository
 
 Repo này chỉ nên chứa:
 
-- ecosystem overview,
-- screenshots,
-- public FAQ,
-- roadmap và privacy summary,
-- support và security contact paths.
+- Ecosystem overview,
+- Screenshots,
+- Public FAQ,
+- Roadmap và privacy summary,
+- Support và security contact paths.

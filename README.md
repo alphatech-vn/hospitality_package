@@ -71,49 +71,49 @@ The "wow" is that guest interaction, service delivery, and business operations a
 
 Guest-facing in-room interface for:
 
-- welcome and membership information,
-- in-room dining,
-- service bookings,
-- concierge-style access,
-- room controls such as lighting, temperature, curtains, and scenes.
+- Welcome and membership information,
+- In-room dining,
+- Service bookings,
+- Concierge-style access,
+- Room controls such as lighting, temperature, curtains, and scenes.
 
 Live surface:
 
-- https://alphabotapphub.pages.dev/hospitalityapp_dashboard/
+- Smart Tablet Live Surface: https://alphabotapphub.pages.dev/hospitalityapp_dashboard/
 
 ### 2. Smart CMS
 
 Staff-facing central management workspace for:
 
-- room reservations and room status,
-- service bookings and service requests,
-- menu editing,
-- content and services,
-- internal messages,
-- staff management,
-- analytics.
+- Room reservations and room status,
+- Service bookings and service requests,
+- Menu editing,
+- Content and services,
+- Internal messages,
+- Staff management,
+- Analytics.
 
 Live surface:
 
-- https://alphabotapphub.pages.dev/hospitalityapp/
+- Smart CMS Live Surface: https://alphabotapphub.pages.dev/hospitalityapp/
 
 ### 3. Operations & CRM
 
 Operations and reservation management workspace for:
 
-- reservation calendar,
-- check-in and check-out,
-- reservation history,
-- guest folio and communication,
-- housekeeping and maintenance,
-- room and task management,
-- revenue management,
-- analytics and reporting,
-- employee management.
+- Reservation calendar,
+- Check-in and check-out,
+- Reservation history,
+- Guest folio and communication,
+- Housekeeping and maintenance,
+- Room and task management,
+- Revenue management,
+- Analytics and reporting,
+- Employee management.
 
 Live surface:
 
-- https://alphabotapphub.pages.dev/hospitalityreservation/
+- Operations & CRM Live Surface: https://alphabotapphub.pages.dev/hospitalityreservation/
 
 ## What You Get
 
@@ -180,10 +180,10 @@ That is why the suite is stronger as an ecosystem than as a single app demo.
 
 ### Included in this ecosystem demo
 
-- portfolio landing surface,
-- guest tablet experience,
+- Portfolio landing surface,
+- Guest tablet experience,
 - Smart CMS management layer,
-- operations and CRM workspace.
+- Operations and CRM workspace.
 
 ### Important caveats
 
@@ -239,25 +239,25 @@ Hospitality Suite is a closed-source hospitality product ecosystem.
 
 This repository exists to:
 
-- explain the ecosystem,
-- describe the role of each product,
-- publish screenshots and public documentation,
-- provide support and contact routes.
+- Explain the ecosystem,
+- Describe the role of each product,
+- Publish screenshots and public documentation,
+- Provide support and contact routes.
 
 It does not include:
 
-- application source code,
-- deployment infrastructure,
-- private credentials,
-- customer or guest data,
-- integration secrets.
+- Application source code,
+- Deployment infrastructure,
+- Private credentials,
+- Customer or guest data,
+- Integration secrets.
 
 ## Repository Scope
 
 This repo should stay limited to public-facing material:
 
-- ecosystem overview,
-- screenshots,
-- public FAQ,
-- roadmap and privacy summary,
-- support and security contact paths.
+- Ecosystem overview,
+- Screenshots,
+- Public FAQ,
+- Roadmap and privacy summary,
+- Support and security contact paths.
