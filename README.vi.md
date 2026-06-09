@@ -49,7 +49,7 @@ Nó trình bày hospitality như một hệ thống kết nối với ba sản p
 
 1. **Smart Tablet** cho trải nghiệm khách trong phòng  
 2. **Smart CMS** cho quản lý nội dung và dịch vụ ở cấp trung tâm  
-3. **Operations & CRM** cho đặt phòng, tác vụ, doanh thu và workflow vận hành
+3. **Operations & CRM** cho đặt phòng, tác vụ, doanh thu và quy trình vận hành
 
 Điểm "wow" không phải là từng app tồn tại riêng lẻ.  
 Điểm "wow" là tương tác của khách, quá trình phục vụ và vận hành kinh doanh được thiết kế như một hệ sinh thái thống nhất.
@@ -68,7 +68,7 @@ Giao diện trong phòng cho khách, phục vụ:
 - Truy cập concierge,
 - Điều khiển phòng như đèn, nhiệt độ, rèm và các chế độ.
 
-Live surface:
+Trang demo:
 
 - Smart Tablet Live Surface: https://alphabotapphub.pages.dev/hospitalityapp_dashboard/
 
@@ -77,51 +77,51 @@ Live surface:
 Workspace quản lý trung tâm cho nhân sự, phục vụ:
 
 - Đặt phòng và trạng thái phòng,
-- Booking dịch vụ và service requests,
-- Chỉnh menu,
-- Quản lý content và services,
+- Đặt dịch vụ và yêu cầu phục vụ,
+- Chỉnh sửa menu,
+- Quản lý nội dung và dịch vụ,
 - Tin nhắn nội bộ,
 - Quản lý nhân sự,
-- Analytics.
+- Phân tích dữ liệu.
 
-Live surface:
+Trang demo:
 
 - Smart CMS Live Surface: https://alphabotapphub.pages.dev/hospitalityapp/
 
 ### 3. Operations & CRM
 
-Workspace vận hành và CRM cho:
+Không gian làm việc cho vận hành và CRM, phục vụ:
 
 - Lịch đặt phòng,
 - Check-in và check-out,
 - Lịch sử đặt phòng,
-- Guest folio và giao tiếp với khách,
-- Housekeeping và maintenance,
-- Quản lý phòng và task,
-- Revenue management,
-- Analytics và reporting,
-- Employee management.
+- Hồ sơ lưu trú của khách và giao tiếp với khách,
+- Buồng phòng và bảo trì,
+- Quản lý phòng và tác vụ,
+- Quản lý doanh thu,
+- Phân tích dữ liệu và báo cáo,
+- Quản lý nhân sự.
 
-Live surface:
+Trang demo:
 
 - Operations & CRM Live Surface: https://alphabotapphub.pages.dev/hospitalityreservation/
 
 ## Bạn Nhận Được Gì
 
 - `Lớp Trải Nghiệm Khách` cho dịch vụ số và điều khiển trong phòng
-- `Lớp Điều Phối Tài Sản` cho content, menu, yêu cầu và vận hành dịch vụ
+- `Lớp Điều Phối Tài Sản` cho nội dung, menu, yêu cầu và vận hành dịch vụ
 - `Lớp Vận Hành Kinh Doanh` cho đặt phòng, tác vụ, doanh thu và quản trị khách
 - `Câu Chuyện Portfolio` dành cho chuỗi khách sạn và căn hộ cao cấp
 - `Bộ Demo Đa Surface` để cho thấy một hệ sinh thái có thể phục vụ nhiều vai trò
 
 ## Nhìn Nhanh
 
-- Bộ suite hospitality dạng hosted
-- Trang portfolio và tư vấn
+- Bộ giải pháp hospitality dạng hosted
+- Trang giới thiệu hệ sinh thái và tư vấn
 - Smart Tablet cho khách
 - Smart CMS cho đội vận hành tài sản
 - Operations & CRM cho vận hành hậu trường
-- Surface công khai song ngữ ở cấp hệ sinh thái
+- Bề mặt công khai song ngữ ở cấp hệ sinh thái
 
 ## Xem Nhanh Giao Diện
 
@@ -137,10 +137,10 @@ Live surface:
    Khách trong phòng xem thông tin, gọi món, gửi yêu cầu dịch vụ và điều khiển không gian qua Smart Tablet.
 
 2. **Thực Thi Tại Tài Sản**
-   Nhân sự quản lý yêu cầu, menu, content, đặt phòng và khả năng phản hồi qua Smart CMS.
+   Nhân sự quản lý yêu cầu, menu, nội dung, đặt phòng và khả năng phản hồi qua Smart CMS.
 
 3. **Vận Hành Kinh Doanh**
-   Bộ phận quản lý và vận hành điều phối reservation, folio, task, planning phòng và báo cáo qua Operations & CRM.
+   Bộ phận quản lý và vận hành điều phối đặt phòng, hồ sơ lưu trú, tác vụ, kế hoạch phòng và báo cáo qua Operations & CRM.
 
 4. **Giá Trị Chiến Lược**
    Hệ sinh thái này nhằm nâng trải nghiệm khách, giảm ma sát cho nhân sự và tạo góc nhìn thương mại tốt hơn trên toàn tài sản.
@@ -164,17 +164,17 @@ Hospitality Suite được thiết kế cho một bài toán thực tế:
 
 ### Có Trong Demo Hệ Sinh Thái
 
-- Portfolio landing surface,
-- Guest tablet experience,
-- Smart CMS management layer,
-- Operations and CRM workspace.
+- Trang giới thiệu hệ sinh thái,
+- Trải nghiệm tablet cho khách,
+- Lớp quản lý Smart CMS,
+- Không gian làm việc Operations & CRM.
 
 ### Lưu Ý Quan Trọng
 
-- Repository này không phải source repository
-- Các surface live hiện có vẻ là môi trường demo hoặc showcase
-- Tích hợp thực tế như PMS, POS, billing, phần cứng hay IoT sẽ phụ thuộc vào triển khai cụ thể
-- Role access và data behavior có thể thay đổi trong môi trường production
+- Repository này không phải kho mã nguồn
+- Các bề mặt live hiện có vẻ là môi trường demo hoặc showcase
+- Tích hợp thực tế như PMS, POS, thanh toán, phần cứng hay IoT sẽ phụ thuộc vào triển khai cụ thể
+- Phân quyền truy cập và hành vi dữ liệu có thể thay đổi trong môi trường production
 
 ## Tình Trạng Phát Hành
 
@@ -186,7 +186,7 @@ Hospitality Suite được thiết kế cho một bài toán thực tế:
 ## Bắt Đầu Trong 3 Bước
 
 1. **Xem** trang hệ sinh thái để hiểu positioning ở cấp portfolio.
-2. **Khám Phá** từng app con để thấy cách vai trò được chia giữa khách, nhân sự tài sản và đội vận hành.
+2. **Khám Phá** từng ứng dụng con để thấy cách vai trò được chia giữa khách, nhân sự tài sản và đội vận hành.
 3. **Liên Hệ** đội ngũ nếu cần trao đổi về triển khai, tùy biến hoặc bài toán hospitality cụ thể.
 
 ## Bắt Đầu Từ Đây
@@ -208,7 +208,7 @@ Hospitality Suite được thiết kế cho một bài toán thực tế:
 
 <p align="center">
   <strong>Muốn xem cách trải nghiệm khách, thực thi dịch vụ và kiểm soát vận hành có thể sống chung trong một stack hospitality?</strong><br>
-  Hãy bắt đầu từ trang hệ sinh thái, sau đó đi tiếp vào ba surface live của từng sản phẩm con.
+  Hãy bắt đầu từ trang hệ sinh thái, sau đó đi tiếp vào ba trang demo live của từng sản phẩm con.
 </p>
 
 <p align="center">
@@ -219,29 +219,29 @@ Hospitality Suite được thiết kế cho một bài toán thực tế:
 
 ## Lưu Ý Closed-Source
 
-Hospitality Suite là một hệ sinh thái hospitality closed-source.
+Hospitality Suite là một hệ sinh thái hospitality dạng closed-source.
 
 Repository này tồn tại để:
 
 - Giải thích hệ sinh thái,
 - Mô tả vai trò của từng app con,
-- Công bố screenshot và tài liệu public,
+- Công bố ảnh chụp màn hình và tài liệu public,
 - Cung cấp đầu mối liên hệ và hỗ trợ.
 
 Nó không bao gồm:
 
-- Application source code,
-- Deployment infrastructure,
-- Private credentials,
-- Customer hoặc guest data,
-- Integration secrets.
+- Mã nguồn ứng dụng,
+- Hạ tầng triển khai,
+- Thông tin xác thực riêng tư,
+- Dữ liệu khách hàng hoặc dữ liệu khách lưu trú,
+- Bí mật tích hợp hệ thống.
 
 ## Phạm Vi Repository
 
 Repo này chỉ nên chứa:
 
-- Ecosystem overview,
-- Screenshots,
-- Public FAQ,
-- Roadmap và privacy summary,
-- Support và security contact paths.
+- Tổng quan hệ sinh thái,
+- Ảnh chụp màn hình,
+- Câu hỏi thường gặp,
+- Lộ trình và tóm tắt quyền riêng tư,
+- Đầu mối hỗ trợ và báo cáo bảo mật.
