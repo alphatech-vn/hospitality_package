@@ -1,0 +1,247 @@
+# Hospitality Suite
+
+<p align="center">
+  <a href="https://alphabotapphub.pages.dev/hospitalitypackage/"><img src="assets/screenshots/01-ecosystem-home.png" alt="Hospitality Suite ecosystem" width="100%"></a>
+</p>
+
+<p align="center">
+  <strong>Hệ sinh thái vận hành hospitality kết nối trải nghiệm khách, điều phối dịch vụ và quản trị vận hành cho khách sạn và căn hộ cao cấp.</strong>
+</p>
+
+<p align="center">
+  Hospitality Suite kết hợp ba lớp sản phẩm: Smart Tablet cho khách trong phòng,
+  Smart CMS cho quản lý trung tâm, và Operations & CRM cho đặt phòng, tác vụ, doanh thu và vận hành hậu trường.
+</p>
+
+<p align="center">
+  <img alt="Nền tảng" src="https://img.shields.io/badge/N%E1%BB%81n%20t%E1%BA%A3ng-B%E1%BB%99%20suite%20web%20hosted-0F766E?style=flat-square">
+  <img alt="Mô hình" src="https://img.shields.io/badge/M%C3%B4%20h%C3%ACnh-Stack%20v%E1%BA%ADn%20h%C3%A0nh%20hospitality-1D4ED8?style=flat-square">
+  <img alt="Đối tượng" src="https://img.shields.io/badge/%C4%90%E1%BB%91i%20t%C6%B0%E1%BB%A3ng-Kh%C3%A1ch%20s%E1%BA%A1n%20%26%20C%C4%83n%20h%E1%BB%99%20cao%20c%E1%BA%A5p-F59E0B?style=flat-square">
+  <img alt="License" src="https://img.shields.io/badge/License-Closed--source-7C3AED?style=flat-square">
+</p>
+
+<p align="center">
+  <a href="README.md"><strong>Đọc bản tiếng Anh</strong></a> |
+  <strong>Đọc bằng tiếng Việt</strong>
+</p>
+
+<p align="center">
+  <a href="https://alphabotapphub.pages.dev/hospitalitypackage/"><strong>Trang Live</strong></a>
+  |
+  <a href="SUPPORT.md"><strong>Hỗ Trợ</strong></a>
+  |
+  <a href="docs/FAQ.md"><strong>Câu Hỏi Thường Gặp</strong></a>
+</p>
+
+## Cú Chuyển Lớn
+
+Phần lớn phần mềm hospitality hiện nay vẫn bị phân mảnh:
+
+- Trải nghiệm khách nằm ở một ứng dụng,
+- Yêu cầu dịch vụ nằm ở một ứng dụng khác,
+- Đặt phòng và vận hành lại ở một nơi khác,
+- Nhân sự mất ngữ cảnh giữa các bộ phận,
+- Ban quản lý không nhìn được toàn bộ bức tranh dịch vụ và doanh thu.
+
+Hospitality Suite đổi mô hình đó.
+
+Nó trình bày hospitality như một hệ thống kết nối với ba sản phẩm phối hợp:
+
+1. **Smart Tablet** cho trải nghiệm khách trong phòng  
+2. **Smart CMS** cho quản lý nội dung và dịch vụ ở cấp trung tâm  
+3. **Operations & CRM** cho đặt phòng, tác vụ, doanh thu và workflow vận hành
+
+Điểm "wow" không phải là từng app tồn tại riêng lẻ.  
+Điểm "wow" là tương tác của khách, quá trình phục vụ và vận hành kinh doanh được thiết kế như một hệ sinh thái thống nhất.
+
+> Từ các công cụ khách sạn rời rạc thành một lớp vận hành hospitality được kết nối.
+
+## Tổng Quan Hệ Sinh Thái
+
+### 1. Smart Tablet
+
+Giao diện trong phòng cho khách, phục vụ:
+
+- chào mừng và thông tin thành viên,
+- gọi món ăn tại phòng,
+- đặt dịch vụ,
+- truy cập concierge,
+- điều khiển phòng như đèn, nhiệt độ, rèm và các chế độ.
+
+Live surface:
+
+- https://alphabotapphub.pages.dev/hospitalityapp_dashboard/
+
+### 2. Smart CMS
+
+Workspace quản lý trung tâm cho nhân sự, phục vụ:
+
+- đặt phòng và trạng thái phòng,
+- booking dịch vụ và service requests,
+- chỉnh menu,
+- quản lý content và services,
+- tin nhắn nội bộ,
+- quản lý nhân sự,
+- analytics.
+
+Live surface:
+
+- https://alphabotapphub.pages.dev/hospitalityapp/
+
+### 3. Operations & CRM
+
+Workspace vận hành và CRM cho:
+
+- lịch đặt phòng,
+- check-in và check-out,
+- lịch sử đặt phòng,
+- guest folio và giao tiếp với khách,
+- housekeeping và maintenance,
+- quản lý phòng và task,
+- revenue management,
+- analytics và reporting,
+- employee management.
+
+Live surface:
+
+- https://alphabotapphub.pages.dev/hospitalityreservation/
+
+## Bạn Nhận Được Gì
+
+- `Lớp Trải Nghiệm Khách` cho dịch vụ số và điều khiển trong phòng
+- `Lớp Điều Phối Tài Sản` cho content, menu, yêu cầu và vận hành dịch vụ
+- `Lớp Vận Hành Kinh Doanh` cho đặt phòng, tác vụ, doanh thu và quản trị khách
+- `Câu Chuyện Portfolio` dành cho chuỗi khách sạn và căn hộ cao cấp
+- `Bộ Demo Đa Surface` để cho thấy một hệ sinh thái có thể phục vụ nhiều vai trò
+
+## Nhìn Nhanh
+
+- Bộ suite hospitality dạng hosted
+- Trang portfolio và tư vấn
+- Smart Tablet cho khách
+- Smart CMS cho đội vận hành tài sản
+- Operations & CRM cho vận hành hậu trường
+- Surface công khai song ngữ ở cấp hệ sinh thái
+
+## Xem Nhanh Giao Diện
+
+<p align="center">
+  <img src="assets/screenshots/02-smart-tablet.png" alt="Smart Tablet" width="32%">
+  <img src="assets/screenshots/03-smart-cms.png" alt="Smart CMS" width="32%">
+  <img src="assets/screenshots/04-operations-crm.png" alt="Operations CRM" width="32%">
+</p>
+
+## Hệ Thống Ăn Khớp Với Nhau Như Thế Nào
+
+1. **Tương Tác Của Khách**
+   Khách trong phòng xem thông tin, gọi món, gửi yêu cầu dịch vụ và điều khiển không gian qua Smart Tablet.
+
+2. **Thực Thi Tại Tài Sản**
+   Nhân sự quản lý yêu cầu, menu, content, đặt phòng và khả năng phản hồi qua Smart CMS.
+
+3. **Vận Hành Kinh Doanh**
+   Bộ phận quản lý và vận hành điều phối reservation, folio, task, planning phòng và báo cáo qua Operations & CRM.
+
+4. **Giá Trị Chiến Lược**
+   Hệ sinh thái này nhằm nâng trải nghiệm khách, giảm ma sát cho nhân sự và tạo góc nhìn thương mại tốt hơn trên toàn tài sản.
+
+## Vì Sao Nó Tồn Tại
+
+Hospitality Suite được thiết kế cho một bài toán thực tế:
+
+> "Một khách sạn hoặc chuỗi căn hộ cao cấp cần trải nghiệm khách, điều phối nhân sự và kiểm soát vận hành cùng chạy chung một hệ thống, thay vì sống trong các silo phần mềm riêng lẻ."
+
+Đó là lý do bộ suite này mạnh hơn ở vai trò hệ sinh thái thay vì chỉ là một app đơn lẻ.
+
+## Vì Sao Người Xem Nhớ Nó
+
+- Vì nó cho thấy cả hành trình của khách lẫn hành trình của người vận hành
+- Vì nó giống một hệ thống kinh doanh có thể triển khai hơn là concept demo đơn giản
+- Vì nó nối sự tiện lợi của dịch vụ với độ chặt của vận hành
+- Vì nó trình bày phần mềm hospitality như một stack, không chỉ là một giao diện
+
+## Phạm Vi Sản Phẩm
+
+### Có Trong Demo Hệ Sinh Thái
+
+- portfolio landing surface,
+- guest tablet experience,
+- Smart CMS management layer,
+- operations and CRM workspace.
+
+### Lưu Ý Quan Trọng
+
+- Repository này không phải source repository
+- Các surface live hiện có vẻ là môi trường demo hoặc showcase
+- Tích hợp thực tế như PMS, POS, billing, phần cứng hay IoT sẽ phụ thuộc vào triển khai cụ thể
+- Role access và data behavior có thể thay đổi trong môi trường production
+
+## Tình Trạng Phát Hành
+
+- Ecosystem site: https://alphabotapphub.pages.dev/hospitalitypackage/
+- Smart Tablet: https://alphabotapphub.pages.dev/hospitalityapp_dashboard/
+- Smart CMS: https://alphabotapphub.pages.dev/hospitalityapp/
+- Operations & CRM: https://alphabotapphub.pages.dev/hospitalityreservation/
+
+## Bắt Đầu Trong 3 Bước
+
+1. **Xem** trang hệ sinh thái để hiểu positioning ở cấp portfolio.
+2. **Khám Phá** từng app con để thấy cách vai trò được chia giữa khách, nhân sự tài sản và đội vận hành.
+3. **Liên Hệ** đội ngũ nếu cần trao đổi về triển khai, tùy biến hoặc bài toán hospitality cụ thể.
+
+## Bắt Đầu Từ Đây
+
+- `Trang hệ sinh thái`: https://alphabotapphub.pages.dev/hospitalitypackage/
+- `Smart Tablet`: https://alphabotapphub.pages.dev/hospitalityapp_dashboard/
+- `Smart CMS`: https://alphabotapphub.pages.dev/hospitalityapp/
+- `Operations & CRM`: https://alphabotapphub.pages.dev/hospitalityreservation/
+- `Hỗ Trợ`: [SUPPORT.md](SUPPORT.md)
+- `Câu Hỏi Thường Gặp`: [docs/FAQ.md](docs/FAQ.md)
+- `Lộ Trình`: [docs/ROADMAP.md](docs/ROADMAP.md)
+
+## Hỗ Trợ
+
+- Email: `taminhquan182@gmail.com`
+- Zalo: `0908695494`
+
+## Khám Phá Hospitality Suite
+
+<p align="center">
+  <strong>Muốn xem cách trải nghiệm khách, thực thi dịch vụ và kiểm soát vận hành có thể sống chung trong một stack hospitality?</strong><br>
+  Hãy bắt đầu từ trang hệ sinh thái, sau đó đi tiếp vào ba surface live của từng sản phẩm con.
+</p>
+
+<p align="center">
+  <a href="https://alphabotapphub.pages.dev/hospitalitypackage/"><strong>Mở Trang Hệ Sinh Thái</strong></a>
+  |
+  <a href="SUPPORT.md"><strong>Liên Hệ Hỗ Trợ</strong></a>
+</p>
+
+## Lưu Ý Closed-Source
+
+Hospitality Suite là một hệ sinh thái hospitality closed-source.
+
+Repository này tồn tại để:
+
+- giải thích hệ sinh thái,
+- mô tả vai trò của từng app con,
+- công bố screenshot và tài liệu public,
+- cung cấp đầu mối liên hệ và hỗ trợ.
+
+Nó không bao gồm:
+
+- application source code,
+- deployment infrastructure,
+- private credentials,
+- customer hoặc guest data,
+- integration secrets.
+
+## Phạm Vi Repository
+
+Repo này chỉ nên chứa:
+
+- ecosystem overview,
+- screenshots,
+- public FAQ,
+- roadmap và privacy summary,
+- support và security contact paths.
