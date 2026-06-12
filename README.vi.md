@@ -245,3 +245,8 @@ Repo này chỉ nên chứa:
 - Câu hỏi thường gặp,
 - Lộ trình và tóm tắt quyền riêng tư,
 - Đầu mối hỗ trợ và báo cáo bảo mật.
+
+
+<p align="center">
+  <a href="https://github.com/alphatech-vn"><img src="https://img.shields.io/badge/Back%20to-AlphaTech%20Hub-1b1713?style=for-the-badge&logo=github&logoColor=white" alt="Back to AlphaTech Hub"></a>
+</p>
